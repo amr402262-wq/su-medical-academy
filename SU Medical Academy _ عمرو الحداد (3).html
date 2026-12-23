@@ -2659,6 +2659,25 @@ if (typeof window !== 'undefined') {
   }
 })();
 </script>
-
+<style id="su-bg-fix">
+  html, body {
+    background-color: #0f2a4a !important;
+    background-image: linear-gradient(rgba(10, 22, 40, 0.72), rgba(10, 22, 40, 0.82)), url('academy-background.png') !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+    min-height: 100vh !important;
+  }
+  main, .app-container, #app, #appRoot, .container {
+    background: transparent !important;
+  }
+  .card, .panel, .box, .question-card, .bank-card {
+    background: rgba(15, 42, 74, 0.82) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(212, 175, 55, 0.35) !important;
+    backdrop-filter: blur(4px) !important;
+  }
+</style>
 </body>
 </html>
